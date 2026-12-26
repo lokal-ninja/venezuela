@@ -1,6 +1,6 @@
 ---
 title: Cumaná
 url: /cumana/
-latitude: 10.476
-longitude: -64.186
+latitude: 10.472
+longitude: -64.147
 ---
